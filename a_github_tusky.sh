@@ -21,7 +21,7 @@ git config --global user.email "jenkins_git@nailyk.fr"
 git config --global user.name "nailyk"
 
 # cherry pick commit to change version number
-git cherry-pick 230f8f3917e4e6fe9f376293c4727bfbea7cf1a4
+git cherry-pick 9bdfb4dd5003ceb6ff59a66496811a96be7c1f6c
 
 cat "/var/jenkins_home/workspace/F-Droid/.signing" >> app/gradle.properties
 echo "
